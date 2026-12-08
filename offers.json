@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:20:06.180984+00:00",
+  "updatedAt": "2026-12-08T02:05:50.409649+00:00",
   "offers": [
     {
       "id": "auto-0",
@@ -13,8 +13,8 @@
       "shippingKnown": false,
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/pixel_10_pro_512/friss.html",
-      "date": "2026-12-07T08:20:06.180984+00:00",
+      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_moonstone_2/friss.html",
+      "date": "2026-12-08T02:05:50.409649+00:00",
       "automatic": true
     },
     {
@@ -29,8 +29,8 @@
       "shippingKnown": false,
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_moonstone_2/friss.html",
-      "date": "2026-12-07T08:20:06.180984+00:00",
+      "url": "https://hardverapro.hu/apro/pixel_10_pro_512/friss.html",
+      "date": "2026-12-08T02:05:50.409649+00:00",
       "automatic": true
     },
     {
@@ -45,24 +45,8 @@
       "shippingKnown": false,
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_256gb_obsidian_ujszeru_allapot/friss.html",
-      "date": "2026-12-07T08:20:06.180984+00:00",
-      "automatic": true
-    },
-    {
-      "id": "auto-3",
-      "store": "HardverApró (hirdetések)",
-      "country": "HU",
-      "condition": "unknown",
-      "storage": 256,
-      "price": null,
-      "currency": null,
-      "shipping": 0,
-      "shippingKnown": false,
-      "warranty": "Nem ellenőrzött",
-      "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
       "url": "https://hardverapro.hu/apro/google_pixel_10_pro_16_256_gb/friss.html",
-      "date": "2026-12-07T08:20:06.180984+00:00",
+      "date": "2026-12-08T02:05:50.409649+00:00",
       "automatic": true
     }
   ],
