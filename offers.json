@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:08:12.543807+00:00",
+  "updatedAt": "2026-12-22T23:11:23.166223+00:00",
   "offers": [
     {
       "id": "auto-0",
@@ -13,8 +13,8 @@
       "shippingKnown": false,
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_moonstone_2029_04_alza_g/friss.html",
-      "date": "2026-12-22T14:08:12.543807+00:00",
+      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_2/friss.html",
+      "date": "2026-12-22T23:11:23.166223+00:00",
       "automatic": true
     },
     {
@@ -30,7 +30,23 @@
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
       "url": "https://hardverapro.hu/apro/google_pixel_10_pro_12_256/friss.html",
-      "date": "2026-12-22T14:08:12.543807+00:00",
+      "date": "2026-12-22T23:11:23.166223+00:00",
+      "automatic": true
+    },
+    {
+      "id": "auto-2",
+      "store": "HardverApró (hirdetések)",
+      "country": "HU",
+      "condition": "unknown",
+      "storage": 512,
+      "price": null,
+      "currency": null,
+      "shipping": 0,
+      "shippingKnown": false,
+      "warranty": "Nem ellenőrzött",
+      "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
+      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_moonstone_2029_04_alza_g/friss.html",
+      "date": "2026-12-22T23:11:23.166223+00:00",
       "automatic": true
     }
   ],
