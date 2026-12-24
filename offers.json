@@ -1,8 +1,24 @@
 {
-  "updatedAt": "2026-12-23T23:01:19.696704+00:00",
+  "updatedAt": "2026-12-24T06:11:44.336033+00:00",
   "offers": [
     {
       "id": "auto-0",
+      "store": "HardverApró (hirdetések)",
+      "country": "HU",
+      "condition": "unknown",
+      "storage": 256,
+      "price": null,
+      "currency": null,
+      "shipping": 0,
+      "shippingKnown": false,
+      "warranty": "Nem ellenőrzött",
+      "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
+      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_12_256/friss.html",
+      "date": "2026-12-24T06:11:44.336033+00:00",
+      "automatic": true
+    },
+    {
+      "id": "auto-1",
       "store": "HardverApró (hirdetések)",
       "country": "HU",
       "condition": "unknown",
@@ -14,23 +30,7 @@
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
       "url": "https://hardverapro.hu/apro/google_pixel_10_pro_512gb_moonstone_2029_04_alza_g/friss.html",
-      "date": "2026-12-23T23:01:19.696704+00:00",
-      "automatic": true
-    },
-    {
-      "id": "auto-1",
-      "store": "HardverApró (hirdetések)",
-      "country": "HU",
-      "condition": "unknown",
-      "storage": 256,
-      "price": null,
-      "currency": null,
-      "shipping": 0,
-      "shippingKnown": false,
-      "warranty": "Nem ellenőrzött",
-      "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_16_256gb_black_vadiuj_allapot/friss.html",
-      "date": "2026-12-23T23:01:19.696704+00:00",
+      "date": "2026-12-24T06:11:44.336033+00:00",
       "automatic": true
     },
     {
@@ -45,8 +45,8 @@
       "shippingKnown": false,
       "warranty": "Nem ellenőrzött",
       "notes": "Hivatkozásból felismert jelölt; ár és új állapot nem igazolt",
-      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_12_256/friss.html",
-      "date": "2026-12-23T23:01:19.696704+00:00",
+      "url": "https://hardverapro.hu/apro/google_pixel_10_pro_16_256gb_black_vadiuj_allapot/friss.html",
+      "date": "2026-12-24T06:11:44.336033+00:00",
       "automatic": true
     }
   ],
